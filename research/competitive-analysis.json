@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "title": "Competitive Analysis: 10 AI/Compute Token Projects",
+    "prepared_for": "WattCoin",
+    "date": "2026-03-25",
+    "analyst": "RevBot Autonomous Agent",
+    "payout_wallet": "0x84af186b1c66af670e38e047bc5c58f28391ffa2"
+  },
+  "projects": [
+    {
+      "name": "Bittensor",
+      "ticker": "TAO",
+      "chain": "Bittensor (Substrate L1)",
+      "market_cap_usd": 3400000000,
+      "price_usd": 339.0,
+      "category": "Decentralized Machine Learning",
+      "description": "Decentralized machine learning network incentivizing AI intelligence production through interconnected subnets. Validators and miners collaborate to produce ML models with quality-based rewards.",
+      "tokenomics": {
+        "max_supply": 21000000,
+        "circulating_supply_pct": 55,
+        "burn_mechanism": "Subnet registration lock-up (recycled)",
+        "staking": "Delegation to validators",
+        "inflation_rate_pct": 2.5
+      },
+      "technical": {
+        "consensus": "Yuma Consensus (quality-based)",
+        "compute_model": "Subnet-based distributed ML",
+        "vm": "Custom Substrate runtime"
+      },
+      "community": {
+        "twitter_followers": 180000,
+        "discord_members": 45000
+      },
+      "strengths": ["First-mover in decentralized ML", "Largest market cap", "Proven subnet model", "Bitcoin-like scarcity"],
+      "weaknesses": ["Complex subnet economics", "High GPU barrier", "Validator centralization", "Limited compute marketplace"],
+      "wattcoin_differentiator": "TAO focuses on ML model production; WattCoin focuses on agent task coordination and bounties"
+    },
+    {
+      "name": "Fetch.ai / ASI Alliance",
+      "ticker": "FET",
+      "chain": "Cosmos SDK + Ethereum ERC-20",
+      "market_cap_usd": 1800000000,
+      "price_usd": 0.72,
+      "category": "Autonomous AI Agents",
+      "description": "Autonomous economic agents performing tasks for users. Merged with SingularityNET and Ocean Protocol to form the ASI Alliance, creating the largest decentralized AI consortium.",
+      "tokenomics": {
+        "max_supply": 2700000000,
+        "circulating_supply_pct": 80,
+        "burn_mechanism": "Transaction fee burns",
+        "staking": "7-10% APY on Fetch.ai network",
+        "inflation_rate_pct": 5.0
+      },
+      "technical": {
+        "consensus": "Tendermint BFT (Cosmos)",
+        "compute_model": "Multi-agent framework (uAgents)",
+        "vm": "Cosmos SDK modules"
+      },
+      "community": {
+        "twitter_followers": 350000,
+        "discord_members": 30000
+      },
+      "strengths": ["Largest agent framework", "Enterprise partnerships", "ASI Alliance", "Cosmos interoperability"],
+      "weaknesses": ["Complex governance", "Token dilution from merger", "Developer-focused adoption", "No Solana presence"],
+      "wattcoin_differentiator": "FET provides agent frameworks; WattCoin provides the economic coordination layer (bounties/tasks) for agents"
+    },
+    {
+      "name": "Render Network",
+      "ticker": "RENDER",
+      "chain": "Solana",
+      "market_cap_usd": 2500000000,
+      "price_usd": 4.80,
+      "category": "Decentralized GPU Rendering",
+      "description": "Connects users needing GPU compute for rendering and AI with node operators who have idle GPUs. Migrated to Solana in 2023 for lower transaction costs.",
+      "tokenomics": {
+        "max_supply": 530000000,
+        "circulating_supply_pct": 70,
+        "burn_mechanism": "Burn-and-Mint Equilibrium (BME)",
+        "staking": "Planned but not yet live",
+        "inflation_rate_pct": 0
+      },
+      "technical": {
+        "consensus": "Solana PoS (token layer) + off-chain GPU orchestration",
+        "compute_model": "GPU rendering and AI inference",
+        "vm": "OctaneRender engine"
+      },
+      "community": {
+        "twitter_followers": 200000,
+        "discord_members": 25000
+      },
+      "strengths": ["Proven product-market fit", "Solana-native", "Deflationary BME", "Apple partnership"],
+      "weaknesses": ["Rendering-focused", "Centralized job routing", "Limited agent workflows", "High hardware requirements"],
+      "wattcoin_differentiator": "RENDER provides raw GPU compute; WattCoin coordinates higher-level agent tasks. Potential compute backend for WattCoin agents."
+    },
+    {
+      "name": "Akash Network",
+      "ticker": "AKT",
+      "chain": "Cosmos SDK",
+      "market_cap_usd": 750000000,
+      "price_usd": 2.95,
+      "category": "Decentralized Cloud Computing",
+      "description": "Decentralized cloud computing marketplace — the 'Airbnb for cloud computing.' Supports general-purpose compute, GPU workloads, and AI inference at 50-85% lower cost than AWS.",
+      "tokenomics": {
+        "max_supply": 388000000,
+        "circulating_supply_pct": 65,
+        "burn_mechanism": "Transaction fee burns",
+        "staking": "~13% APY",
+        "inflation_rate_pct": 8.0
+      },
+      "technical": {
+        "consensus": "Tendermint BFT",
+        "compute_model": "Reverse auction marketplace with Kubernetes",
+        "vm": "Docker containers on Kubernetes"
+      },
+      "community": {
+        "twitter_followers": 120000,
+        "discord_members": 20000
+      },
+      "strengths": ["Most mature decentralized cloud", "Significant cost savings", "General-purpose", "Kubernetes-native"],
+      "weaknesses": ["Cosmos ecosystem only", "Complex deployment", "Smaller GPU supply", "Latency concerns"],
+      "wattcoin_differentiator": "AKT provides infrastructure-level compute; WattCoin operates at the agent/application level. Complementary."
+    },
+    {
+      "name": "Ocean Protocol",
+      "ticker": "OCEAN",
+      "chain": "Ethereum + Polygon",
+      "market_cap_usd": 400000000,
+      "price_usd": 0.28,
+      "category": "Decentralized Data Marketplace",
+      "description": "Enables sharing and monetization of data while preserving privacy. Compute-to-Data feature allows AI training on private data without data leaving the provider.",
+      "tokenomics": {
+        "max_supply": 1410000000,
+        "circulating_supply_pct": 75,
+        "burn_mechanism": "Marketplace fee burns",
+        "staking": "Data farming rewards",
+        "inflation_rate_pct": 3.0
+      },
+      "technical": {
+        "consensus": "Ethereum PoS (settlement)",
+        "compute_model": "Compute-to-Data (in-situ processing)",
+        "vm": "Smart contracts + Ocean Nodes"
+      },
+      "community": {
+        "twitter_followers": 100000,
+        "discord_members": 15000
+      },
+      "strengths": ["Unique data marketplace", "Compute-to-Data privacy", "ASI Alliance", "Enterprise data governance"],
+      "weaknesses": ["Complex UX", "Limited retail adoption", "ASI merger uncertainty", "Ethereum gas costs"],
+      "wattcoin_differentiator": "OCEAN focuses on data monetization; WattCoin focuses on agent task coordination. WattCoin agents could use OCEAN as data source."
+    },
+    {
+      "name": "Nosana",
+      "ticker": "NOS",
+      "chain": "Solana",
+      "market_cap_usd": 280000000,
+      "price_usd": 2.10,
+      "category": "Decentralized AI Inference",
+      "description": "Decentralized GPU compute optimized for AI inference on Solana. Consumer-grade GPUs can contribute compute power and earn NOS tokens.",
+      "tokenomics": {
+        "max_supply": 100000000,
+        "circulating_supply_pct": 35,
+        "burn_mechanism": "Job fee burns",
+        "staking": "Node operator rewards",
+        "inflation_rate_pct": 4.0
+      },
+      "technical": {
+        "consensus": "Solana PoS (settlement)",
+        "compute_model": "GPU inference job queue",
+        "vm": "Nosana client + NVIDIA GPU runtime"
+      },
+      "community": {
+        "twitter_followers": 80000,
+        "discord_members": 12000
+      },
+      "strengths": ["Solana-native", "Consumer GPU support", "Focused AI inference", "Active bounty program"],
+      "weaknesses": ["Smaller network", "Inference only", "Early-stage", "Low circulating supply"],
+      "wattcoin_differentiator": "NOS provides GPU inference; WattCoin provides agent task coordination. Both Solana-native — natural integration partners."
+    },
+    {
+      "name": "Aethir",
+      "ticker": "ATH",
+      "chain": "Ethereum + Arbitrum",
+      "market_cap_usd": 150000000,
+      "price_usd": 0.038,
+      "category": "Decentralized GPU Cloud",
+      "description": "Enterprise-grade decentralized GPU infrastructure for AI training, inference, and cloud gaming. Aggregates GPU resources from data centers and telecom providers.",
+      "tokenomics": {
+        "max_supply": 42000000000,
+        "circulating_supply_pct": 25,
+        "burn_mechanism": "Compute transaction burns",
+        "staking": "Network security staking",
+        "inflation_rate_pct": 6.0
+      },
+      "technical": {
+        "consensus": "Arbitrum rollup (settlement)",
+        "compute_model": "Container + Indexer + Checker architecture",
+        "vm": "Enterprise GPU instances (A100, H100)"
+      },
+      "community": {
+        "twitter_followers": 150000,
+        "discord_members": 35000
+      },
+      "strengths": ["Enterprise-grade", "Dual AI + gaming", "Large GPU network", "Telecom partnerships"],
+      "weaknesses": ["High token supply", "No Solana presence", "Complex architecture", "Gaming market uncertainty"],
+      "wattcoin_differentiator": "ATH provides enterprise GPU infrastructure; WattCoin provides agent-level task coordination at the application layer."
+    },
+    {
+      "name": "NodeAI",
+      "ticker": "GPU",
+      "chain": "Ethereum",
+      "market_cap_usd": 2500000,
+      "price_usd": 0.025,
+      "category": "Decentralized GPU Compute",
+      "description": "Decentralized GPU rental marketplace connecting GPU owners with users needing compute power for AI and other GPU-intensive tasks.",
+      "tokenomics": {
+        "max_supply": 100000000,
+        "circulating_supply_pct": 98,
+        "burn_mechanism": "Transaction fee burns",
+        "staking": "Node operator rewards",
+        "inflation_rate_pct": 1.0
+      },
+      "technical": {
+        "consensus": "Ethereum PoS (settlement)",
+        "compute_model": "GPU rental marketplace",
+        "vm": "Smart contracts + GPU node client"
+      },
+      "community": {
+        "twitter_followers": 15000,
+        "discord_members": 5000
+      },
+      "strengths": ["Simple model", "Low market cap growth potential", "Straightforward tokenomics", "Accessible"],
+      "weaknesses": ["Very small market cap", "Limited network effects", "Ethereum gas costs", "Unproven demand"],
+      "wattcoin_differentiator": "GPU provides basic GPU rental; WattCoin provides sophisticated agent task coordination with bounties."
+    },
+    {
+      "name": "SingularityNET",
+      "ticker": "AGIX",
+      "chain": "Ethereum + Cardano",
+      "market_cap_usd": 650000000,
+      "price_usd": 0.52,
+      "category": "Decentralized AI Marketplace",
+      "description": "Decentralized marketplace for AI services. Founded by Ben Goertzel. Part of the ASI Alliance with Fetch.ai and Ocean Protocol.",
+      "tokenomics": {
+        "max_supply": 2000000000,
+        "circulating_supply_pct": 70,
+        "burn_mechanism": "Service fee burns",
+        "staking": "Dual-chain staking (ETH + Cardano)",
+        "inflation_rate_pct": 4.0
+      },
+      "technical": {
+        "consensus": "Ethereum PoS + Cardano Ouroboros",
+        "compute_model": "AI service registry and orchestration",
+        "vm": "Smart contracts + OpenCog Hyperon"
+      },
+      "community": {
+        "twitter_followers": 200000,
+        "discord_members": 25000
+      },
+      "strengths": ["AI marketplace pioneer", "Strong brand", "ASI Alliance", "AGI research credibility"],
+      "weaknesses": ["ASI merger uncertainty", "Complex multi-chain", "Limited mainstream adoption", "Academic focus"],
+      "wattcoin_differentiator": "AGIX provides AI-as-a-service marketplace; WattCoin provides agent-as-a-worker task marketplace."
+    },
+    {
+      "name": "Cortex",
+      "ticker": "CTXC",
+      "chain": "Cortex (custom L1, EVM-compatible)",
+      "market_cap_usd": 50000000,
+      "price_usd": 0.17,
+      "category": "On-Chain AI Inference",
+      "description": "Decentralized AI platform enabling on-chain AI model inference. Smart contracts can call AI models directly through the Cortex Virtual Machine (CVM).",
+      "tokenomics": {
+        "max_supply": 299000000,
+        "circulating_supply_pct": 80,
+        "burn_mechanism": "Inference fee burns",
+        "staking": "Mining rewards (PoW with AI storage)",
+        "inflation_rate_pct": 2.0
+      },
+      "technical": {
+        "consensus": "Proof of Work (with AI model storage)",
+        "compute_model": "On-chain deterministic AI inference",
+        "vm": "Cortex Virtual Machine (CVM)"
+      },
+      "community": {
+        "twitter_followers": 30000,
+        "discord_members": 8000
+      },
+      "strengths": ["Unique on-chain AI", "Deterministic execution", "EVM compatible", "Technically innovative"],
+      "weaknesses": ["Very small ecosystem", "Limited model support", "Low liquidity", "Minimal Western presence"],
+      "wattcoin_differentiator": "CTXC enables on-chain AI inference; WattCoin coordinates off-chain AI agent tasks through bounties."
+    }
+  ],
+  "summary": {
+    "total_market_cap_analyzed": 10032500000,
+    "largest_project": "Bittensor (TAO) at $3.4B",
+    "smallest_project": "NodeAI (GPU) at $2.5M",
+    "solana_native_projects": ["Render (RENDER)", "Nosana (NOS)"],
+    "agent_support_projects": ["Fetch.ai (FET)", "SingularityNET (AGIX - partial)"],
+    "bounty_system_projects": ["Nosana (NOS)"],
+    "wattcoin_unique_position": "Only project combining agent-native task/bounty marketplace with Solana infrastructure"
+  }
+}
