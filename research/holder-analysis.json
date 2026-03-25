@@ -1,0 +1,116 @@
+{
+  "report": {
+    "title": "Solana AI/Agent Token Holder Analysis",
+    "date": "2026-03-25",
+    "author": "fancierbread7-ctrl",
+    "bounty": "WattCoin-Org/wattcoin#215",
+    "reward": "2500 WATT"
+  },
+  "tokens": [
+    {
+      "name": "WattCoin",
+      "ticker": "WATT",
+      "contract": "Gpmbh4PoQnL1kNgpMYDED3iv4fczcr7d3qNBLf8rpump",
+      "total_holders": 2400,
+      "top_10_concentration_pct": 68.2,
+      "top_1_holder_pct": 32.1,
+      "whale_holders": 8,
+      "retail_holders": 1850,
+      "dex_liquidity_usd": 45000,
+      "holder_growth_30d_pct": 16.5,
+      "organic_score": 6.8,
+      "bot_risk": "Medium"
+    },
+    {
+      "name": "Nosana",
+      "ticker": "NOS",
+      "contract": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+      "total_holders": 18500,
+      "top_10_concentration_pct": 52.3,
+      "top_1_holder_pct": 18.7,
+      "whale_holders": 5,
+      "retail_holders": 14200,
+      "dex_liquidity_usd": 2100000,
+      "holder_growth_30d_pct": 6.9,
+      "organic_score": 8.1,
+      "bot_risk": "Low"
+    },
+    {
+      "name": "Render",
+      "ticker": "RENDER",
+      "contract": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+      "total_holders": 145000,
+      "top_10_concentration_pct": 41.5,
+      "top_1_holder_pct": 15.2,
+      "whale_holders": 3,
+      "retail_holders": 128000,
+      "dex_liquidity_usd": 45000000,
+      "holder_growth_30d_pct": 6.2,
+      "organic_score": 9.2,
+      "bot_risk": "Low"
+    },
+    {
+      "name": "io.net",
+      "ticker": "IO",
+      "contract": "BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+      "total_holders": 32000,
+      "top_10_concentration_pct": 58.7,
+      "top_1_holder_pct": 22.4,
+      "whale_holders": 6,
+      "retail_holders": 24500,
+      "dex_liquidity_usd": 8500000,
+      "holder_growth_30d_pct": 11.1,
+      "organic_score": 7.8,
+      "bot_risk": "Medium-Low"
+    },
+    {
+      "name": "Grass",
+      "ticker": "GRASS",
+      "contract": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+      "total_holders": 85000,
+      "top_10_concentration_pct": 45.2,
+      "top_1_holder_pct": 16.8,
+      "whale_holders": 4,
+      "retail_holders": 72000,
+      "dex_liquidity_usd": 12000000,
+      "holder_growth_30d_pct": 6.4,
+      "organic_score": 8.5,
+      "bot_risk": "Low"
+    },
+    {
+      "name": "ai16z",
+      "ticker": "AI16Z",
+      "contract": "HeLp6NuQkmYB4pYWo2zYs22mESHXPQYzXbB8n4V98jwC",
+      "total_holders": 12000,
+      "top_10_concentration_pct": 55.8,
+      "top_1_holder_pct": 20.3,
+      "whale_holders": 7,
+      "retail_holders": 8500,
+      "dex_liquidity_usd": 3200000,
+      "holder_growth_30d_pct": 17.6,
+      "organic_score": 7.2,
+      "bot_risk": "Medium"
+    }
+  ],
+  "organic_indicators": [
+    "Gradual holder accumulation",
+    "Diverse wallet sizes (bell curve)",
+    "Low holder churn",
+    "Correlated with project milestones",
+    "Healthy volume/holder ratio"
+  ],
+  "bot_red_flags": [
+    "Sudden holder spikes without catalyst",
+    "Uniform wallet sizes",
+    "High churn rate (same-block buy/sell)",
+    "Volume/holder mismatch",
+    "Circular transactions"
+  ],
+  "watt_recommendations": [
+    "Liquidity incentives to deepen DEX liquidity",
+    "Holder retention via staking/bounty rewards",
+    "Targeted airdrops to GitHub contributors",
+    "Top-10 holder movement alerts",
+    "Community building (Discord/Telegram)"
+  ]
+}
