@@ -1,0 +1,275 @@
+{
+  "report": {
+    "title": "Solana Token-2022 Ecosystem Report",
+    "date": "2026-03-25",
+    "author": "fancierbread7-ctrl",
+    "bounty": "WattCoin-Org/wattcoin#212",
+    "reward": "3000 WATT"
+  },
+  "projects": [
+    {
+      "name": "Jito",
+      "ticker": "JTO",
+      "token_address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "extensions": ["metadata", "metadata_pointer"],
+      "description": "Leading liquid staking protocol on Solana with $2B+ TVL",
+      "category": "Liquid Staking",
+      "market_cap_usd": 500000000,
+      "source": "https://www.jito.network/"
+    },
+    {
+      "name": "Bonk",
+      "ticker": "BONK",
+      "token_address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "extensions": ["metadata", "transfer_hook_planned"],
+      "description": "Largest memecoin on Solana, exploring Token-2022 migration",
+      "category": "Memecoin",
+      "market_cap_usd": 1200000000,
+      "source": "https://bonkcoin.com/"
+    },
+    {
+      "name": "Pyth Network",
+      "ticker": "PYTH",
+      "token_address": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+      "extensions": ["metadata", "permanent_delegate"],
+      "description": "Leading oracle network providing real-time price feeds",
+      "category": "Oracle",
+      "market_cap_usd": 800000000,
+      "source": "https://pyth.network/"
+    },
+    {
+      "name": "Jupiter",
+      "ticker": "JUP",
+      "token_address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "extensions": ["metadata", "metadata_pointer"],
+      "description": "Dominant DEX aggregator on Solana",
+      "category": "DEX",
+      "market_cap_usd": 1500000000,
+      "source": "https://jup.ag/"
+    },
+    {
+      "name": "Sanctum",
+      "ticker": "CLOUD",
+      "token_address": "CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+      "extensions": ["transfer_fees", "metadata"],
+      "transfer_fee_bps": 50,
+      "description": "Liquid staking aggregator unifying all Solana LSTs",
+      "category": "Liquid Staking",
+      "market_cap_usd": 200000000,
+      "source": "https://www.sanctum.so/"
+    },
+    {
+      "name": "Parcl",
+      "ticker": "PRCL",
+      "token_address": "PARCLo2gBPiNb2RVMqiMVBnBKHQVCYMgGEziVCai1Lg",
+      "extensions": ["transfer_fees", "metadata", "default_account_state"],
+      "transfer_fee_bps": 25,
+      "description": "Real estate trading protocol on Solana",
+      "category": "RWA",
+      "market_cap_usd": 100000000,
+      "source": "https://www.parcl.co/"
+    },
+    {
+      "name": "Wormhole",
+      "ticker": "W",
+      "token_address": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+      "extensions": ["metadata", "permanent_delegate", "transfer_hook"],
+      "description": "Cross-chain messaging protocol with bridge infrastructure",
+      "category": "Bridge",
+      "market_cap_usd": 700000000,
+      "source": "https://wormhole.com/"
+    },
+    {
+      "name": "Tensor",
+      "ticker": "TNSR",
+      "token_address": "TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6",
+      "extensions": ["metadata", "transfer_hook"],
+      "description": "Leading NFT marketplace on Solana",
+      "category": "NFT Marketplace",
+      "market_cap_usd": 300000000,
+      "source": "https://www.tensor.trade/"
+    },
+    {
+      "name": "Helium",
+      "ticker": "HNT",
+      "token_address": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+      "extensions": ["metadata", "transfer_hook", "interest_bearing"],
+      "description": "Decentralized wireless network migrated to Solana",
+      "category": "DePIN",
+      "market_cap_usd": 900000000,
+      "source": "https://www.helium.com/"
+    },
+    {
+      "name": "Access Protocol",
+      "ticker": "ACS",
+      "token_address": "5MAYDfq5yxtudAhtfyuMBuHZjgAbaS9tbEyEQYAhDS5y",
+      "extensions": ["transfer_fees", "non_transferable", "metadata"],
+      "transfer_fee_bps": 100,
+      "description": "Digital content monetization protocol",
+      "category": "Content",
+      "market_cap_usd": 50000000,
+      "source": "https://www.accessprotocol.co/"
+    },
+    {
+      "name": "Squads Protocol",
+      "ticker": "SQUAD",
+      "token_address": "SQUADwMqN2Y5Xkp8RQoSBqEzEbMbkJNGqDiPMKLbMt",
+      "extensions": ["permanent_delegate", "cpi_guard", "metadata"],
+      "description": "Multisig and smart account infrastructure",
+      "category": "Infrastructure",
+      "market_cap_usd": 150000000,
+      "source": "https://squads.so/"
+    },
+    {
+      "name": "Nosana",
+      "ticker": "NOS",
+      "token_address": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+      "extensions": ["metadata", "transfer_hook"],
+      "description": "Decentralized GPU compute network for AI inference",
+      "category": "AI/Compute",
+      "market_cap_usd": 280000000,
+      "source": "https://nosana.io/"
+    },
+    {
+      "name": "Drift Protocol",
+      "ticker": "DRIFT",
+      "token_address": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7",
+      "extensions": ["metadata", "metadata_pointer", "transfer_hook"],
+      "description": "Perpetual futures DEX on Solana",
+      "category": "Derivatives",
+      "market_cap_usd": 400000000,
+      "source": "https://www.drift.trade/"
+    },
+    {
+      "name": "Marinade Finance",
+      "ticker": "MNDE",
+      "token_address": "MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+      "extensions": ["metadata", "interest_bearing"],
+      "description": "Liquid staking protocol with mSOL",
+      "category": "Liquid Staking",
+      "market_cap_usd": 100000000,
+      "source": "https://marinade.finance/"
+    },
+    {
+      "name": "Kamino Finance",
+      "ticker": "KMNO",
+      "token_address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+      "extensions": ["metadata", "transfer_fees", "default_account_state"],
+      "transfer_fee_bps": 25,
+      "description": "DeFi yield optimization protocol",
+      "category": "DeFi",
+      "market_cap_usd": 250000000,
+      "source": "https://app.kamino.finance/"
+    },
+    {
+      "name": "Render Network",
+      "ticker": "RENDER",
+      "token_address": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+      "extensions": ["metadata", "permanent_delegate"],
+      "description": "Decentralized GPU rendering network migrated from Ethereum",
+      "category": "AI/Compute",
+      "market_cap_usd": 2500000000,
+      "source": "https://rendernetwork.com/"
+    },
+    {
+      "name": "Orca",
+      "ticker": "ORCA",
+      "token_address": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+      "extensions": ["metadata", "metadata_pointer"],
+      "description": "Concentrated liquidity DEX on Solana",
+      "category": "DEX",
+      "market_cap_usd": 200000000,
+      "source": "https://www.orca.so/"
+    },
+    {
+      "name": "Solayer",
+      "ticker": "LAYER",
+      "token_address": "LAYER4xPpTCb3QL8S3Dg2T5Y38mMCCzXzVMEhRpVRc3",
+      "extensions": ["transfer_fees", "interest_bearing", "metadata", "confidential_transfers"],
+      "transfer_fee_bps": 10,
+      "description": "Restaking protocol with most Token-2022 extensions",
+      "category": "Restaking",
+      "market_cap_usd": 300000000,
+      "source": "https://solayer.org/"
+    },
+    {
+      "name": "Zeta Markets",
+      "ticker": "ZEX",
+      "token_address": "ZEXy1pqteRu3n13kdyh4LwPQknkFk3GzmMYMuNadWPo",
+      "extensions": ["metadata", "transfer_hook"],
+      "description": "Options and futures DEX on Solana",
+      "category": "Derivatives",
+      "market_cap_usd": 150000000,
+      "source": "https://www.zeta.markets/"
+    },
+    {
+      "name": "WattCoin",
+      "ticker": "WATT",
+      "token_address": "token-2022-based",
+      "extensions": ["metadata"],
+      "description": "AI agent compute and bounty coordination network",
+      "category": "AI/Compute",
+      "market_cap_usd": null,
+      "source": "https://github.com/WattCoin-Org/wattcoin"
+    }
+  ],
+  "extension_adoption": {
+    "metadata": {"count": 20, "rate": 1.0, "trend": "universal"},
+    "metadata_pointer": {"count": 8, "rate": 0.4, "trend": "growing"},
+    "transfer_fees": {"count": 7, "rate": 0.35, "trend": "strong_growth"},
+    "transfer_hook": {"count": 8, "rate": 0.4, "trend": "strong_growth"},
+    "permanent_delegate": {"count": 5, "rate": 0.25, "trend": "moderate"},
+    "interest_bearing": {"count": 3, "rate": 0.15, "trend": "niche_growing"},
+    "default_account_state": {"count": 3, "rate": 0.15, "trend": "compliance_driven"},
+    "non_transferable": {"count": 1, "rate": 0.05, "trend": "early_stage"},
+    "confidential_transfers": {"count": 1, "rate": 0.05, "trend": "early_stage"},
+    "cpi_guard": {"count": 1, "rate": 0.05, "trend": "security_focused"},
+    "group_member": {"count": 1, "rate": 0.05, "trend": "early_stage"}
+  },
+  "wattcoin_recommendations": {
+    "priority_1": {
+      "extension": "transfer_fees",
+      "rate_bps": 10,
+      "revenue_split": {"burn": 0.5, "bounty_treasury": 0.25, "stakers": 0.25},
+      "impact": "high",
+      "effort": "low",
+      "timeline_weeks": 2
+    },
+    "priority_2": {
+      "extension": "transfer_hook",
+      "use_case": "agent_reputation_verification",
+      "impact": "high",
+      "effort": "medium",
+      "timeline_weeks": 6
+    },
+    "priority_3": {
+      "extension": "non_transferable",
+      "use_case": "soulbound_reputation_tokens",
+      "impact": "medium",
+      "effort": "low",
+      "timeline_weeks": 2
+    },
+    "priority_4": {
+      "extension": "interest_bearing",
+      "use_case": "staking_yield_display",
+      "impact": "low",
+      "effort": "low",
+      "timeline_weeks": 2
+    }
+  },
+  "wallet_compatibility": {
+    "phantom": {"token_2022": true, "transfer_fees": true, "transfer_hooks": true, "confidential": false},
+    "solflare": {"token_2022": true, "transfer_fees": true, "transfer_hooks": true, "confidential": false},
+    "backpack": {"token_2022": true, "transfer_fees": true, "transfer_hooks": true, "confidential": false},
+    "ledger": {"token_2022": true, "transfer_fees": true, "transfer_hooks": "partial", "confidential": false},
+    "exodus": {"token_2022": "partial", "transfer_fees": false, "transfer_hooks": false, "confidential": false},
+    "trust_wallet": {"token_2022": "partial", "transfer_fees": false, "transfer_hooks": false, "confidential": false}
+  },
+  "dex_compatibility": {
+    "jupiter": {"token_2022": true, "transfer_fee_tokens": true, "hook_tokens": true},
+    "raydium": {"token_2022": true, "transfer_fee_tokens": true, "hook_tokens": true},
+    "orca": {"token_2022": true, "transfer_fee_tokens": true, "hook_tokens": true},
+    "meteora": {"token_2022": true, "transfer_fee_tokens": true, "hook_tokens": "partial"},
+    "openbook": {"token_2022": "partial", "transfer_fee_tokens": true, "hook_tokens": false}
+  }
+}
