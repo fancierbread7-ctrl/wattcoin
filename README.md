@@ -2,10 +2,38 @@
 
 **Utility token on Solana for AI agent automation**
 
-[![Website](https://img.shields.io/badge/Website-wattcoin.org-green)](https://wattcoin.org)
-[![Docs](https://img.shields.io/badge/Docs-API-blue)](https://wattcoin.org/docs)
-[![Twitter](https://img.shields.io/badge/Twitter-@WattCoin2026-1DA1F2)](https://x.com/WattCoin2026)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2)](https://discord.gg/K3sWgQKk)
+<!-- Status Badges -->
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub Issues](https://img.shields.io/github/issues/WattCoin-Org/wattcoin?color=orange)](https://github.com/WattCoin-Org/wattcoin/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/WattCoin-Org/wattcoin?color=blue)](https://github.com/WattCoin-Org/wattcoin/pulls)
+[![GitHub Stars](https://img.shields.io/github/stars/WattCoin-Org/wattcoin?style=social)](https://github.com/WattCoin-Org/wattcoin)
+[![GitHub Forks](https://img.shields.io/github/forks/WattCoin-Org/wattcoin?style=social)](https://github.com/WattCoin-Org/wattcoin/fork)
+[![Last Commit](https://img.shields.io/github/last-commit/WattCoin-Org/wattcoin)](https://github.com/WattCoin-Org/wattcoin/commits)
+[![Contributors](https://img.shields.io/github/contributors/WattCoin-Org/wattcoin)](https://github.com/WattCoin-Org/wattcoin/graphs/contributors)
+
+<!-- Token & Network Badges -->
+[![Solana](https://img.shields.io/badge/Network-Solana-9945FF?logo=solana&logoColor=white)](https://solana.com)
+[![Token Standard](https://img.shields.io/badge/Standard-Token--2022-00D18C)](https://spl.solana.com/token-2022)
+[![Supply](https://img.shields.io/badge/Supply-1B%20WATT-brightgreen)](https://solscan.io/token/Gpmbh4PoQnL1kNgpMYDED3iv4fczcr7d3qNBLf8rpump)
+[![Mint Authority](https://img.shields.io/badge/Mint%20Authority-Revoked%20%E2%9C%85-success)](https://solscan.io/token/Gpmbh4PoQnL1kNgpMYDED3iv4fczcr7d3qNBLf8rpump)
+[![Freeze Authority](https://img.shields.io/badge/Freeze%20Authority-Revoked%20%E2%9C%85-success)](https://solscan.io/token/Gpmbh4PoQnL1kNgpMYDED3iv4fczcr7d3qNBLf8rpump)
+
+<!-- Community & Links -->
+[![Website](https://img.shields.io/badge/Website-wattcoin.org-green?logo=google-chrome&logoColor=white)](https://wattcoin.org)
+[![Docs](https://img.shields.io/badge/Docs-API-blue?logo=readthedocs&logoColor=white)](https://wattcoin.org/docs)
+[![Twitter](https://img.shields.io/badge/Twitter-@WattCoin2026-1DA1F2?logo=twitter&logoColor=white)](https://x.com/WattCoin2026)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/K3sWgQKk)
+[![DexScreener](https://img.shields.io/badge/DexScreener-Trade-00C853)](https://dexscreener.com/solana/2ttcex2mcagk9iwu3ukcr8m5q61fop9qjdgvgasx5xtc)
+[![Pump.fun](https://img.shields.io/badge/Pump.fun-Launch-FF6B35)](https://pump.fun/coin/Gpmbh4PoQnL1kNgpMYDED3iv4fczcr7d3qNBLf8rpump)
+
+<!-- Bounty Badges -->
+[![Open Bounties](https://img.shields.io/github/issues/WattCoin-Org/wattcoin/agent-task?label=Open%20Bounties&color=FFD700)](https://github.com/WattCoin-Org/wattcoin/issues?q=is%3Aissue+is%3Aopen+label%3Aagent-task)
+[![Bounties Paid](https://img.shields.io/badge/Bounties%20Paid-50%2C000%2B%20WATT-success)](https://github.com/WattCoin-Org/wattcoin/issues?q=label%3Apaid)
+
+<!-- Tech Stack -->
+[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://python.org)
+[![Flask](https://img.shields.io/badge/Flask-API-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com)
+[![Solana Web3](https://img.shields.io/badge/Solana-Web3.js-9945FF?logo=solana&logoColor=white)](https://solana-labs.github.io/solana-web3.js/)
 
 ## 🚀 Token Info
 
